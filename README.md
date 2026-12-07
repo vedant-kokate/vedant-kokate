@@ -11,9 +11,9 @@ I write code at HighLevel, read more than is probably healthy, and move to a new
 
 - 💼 **Software Engineer at [HighLevel](https://www.gohighlevel.com/)**, on Conversations: backend and performance
 - 📊 Before that, **BrowserStack**: led the MySQL-to-ClickHouse reporting migration (500M+ row tables, from timeouts to under 300ms)
-- 🛠️ Lately building things from scratch to see how they work: [Git in Rust](https://github.com/vedant-kokate/codecrafters-git-rust), [Redis](https://github.com/vedant-kokate/codecrafters-redis-python), [SQLite](https://github.com/vedant-kokate/codecrafters-sqlite-python), [a DNS server](https://github.com/vedant-kokate/codecrafters-dns-server-python), [a BitTorrent client](https://github.com/vedant-kokate/codecrafters-bittorrent-python) and [a Claude Code-style agent](https://github.com/vedant-kokate/codecrafters-claude-code-python)
+- 🛠️ Lately building things from scratch to see how they work: [Git in Rust](https://github.com/vedant-kokate/codecrafters-git-rust), [Redis](https://github.com/vedant-kokate/codecrafters-redis-python), [SQLite](https://github.com/vedant-kokate/codecrafters-sqlite-python), [a DNS server](https://github.com/vedant-kokate/codecrafters-dns-server-python), [a BitTorrent client](https://github.com/vedant-kokate/codecrafters-bittorrent-python) and [a Claude Code-style agent](https://github.com/vedant-kokate/codecrafters-claude-code-python), all through [CodeCrafters](https://app.codecrafters.io/users/vedant-kokate)
 - 🛰️ Wrote the firmware for [BeliefSat](https://github.com/vedant-kokate/BeliefSat), a student-built PocketQube satellite launched via ISRO in 2025
-- 🏆 All-India rank 271 in [Google Hash Code 2021](https://github.com/vedant-kokate/Hash-Code-2021) (10,000+ teams) · [252 Project Euler problems](https://github.com/vedant-kokate/Project-Euler), top 0.2%
+- 🏆 All-India rank 271 in [Google Hash Code 2021](https://github.com/vedant-kokate/Hash-Code-2021) (10,000+ teams) · [260 Project Euler problems](https://github.com/vedant-kokate/Project-Euler), top 0.2%
 - ✍️ I write about code, books and travel at [vedantkokate.me](https://vedantkokate.me/blog)
 
 <br>
@@ -57,6 +57,9 @@ I write code at HighLevel, read more than is probably healthy, and move to a new
 <div align="center">
   <a href="https://vedantkokate.me" target="_blank">
     <img src="https://img.shields.io/badge/Website-2ecc71?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+  </a>
+  <a href="https://app.codecrafters.io/users/vedant-kokate" target="_blank">
+    <img src="https://img.shields.io/badge/CodeCrafters-111827?style=for-the-badge&logoColor=white" alt="CodeCrafters" />
   </a>
   <a href="https://www.linkedin.com/in/vedant-kokate-723030182/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
