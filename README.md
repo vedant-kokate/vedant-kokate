@@ -9,7 +9,7 @@
 ## About Me
 I write code at HighLevel, read more than is probably healthy, and move to a new city every month or so.
 
-- 💼 **Software Engineer at [HighLevel](https://www.gohighlevel.com/)**, on Conversations: backend and performance
+- 💼 **Software Engineer at [HighLevel](https://www.gohighlevel.com/)**, on Conversations: backend and performance.
 - 📊 Before that, **BrowserStack**: led the MySQL-to-ClickHouse reporting migration (500M+ row tables, from timeouts to under 300ms)
 - 🛠️ Lately building things from scratch to see how they work: [Git in Rust](https://github.com/vedant-kokate/codecrafters-git-rust), [Redis](https://github.com/vedant-kokate/codecrafters-redis-python), [SQLite](https://github.com/vedant-kokate/codecrafters-sqlite-python), [a DNS server](https://github.com/vedant-kokate/codecrafters-dns-server-python), [a BitTorrent client](https://github.com/vedant-kokate/codecrafters-bittorrent-python) and [a Claude Code-style agent](https://github.com/vedant-kokate/codecrafters-claude-code-python), all through [CodeCrafters](https://app.codecrafters.io/users/vedant-kokate)
 - 🛰️ Wrote the firmware for [BeliefSat](https://github.com/vedant-kokate/BeliefSat), a student-built PocketQube satellite launched via ISRO in 2025
