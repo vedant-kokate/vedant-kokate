@@ -11,10 +11,16 @@ I write code at HighLevel, read more than is probably healthy, and move to a new
 
 - 💼 **Software Engineer at [HighLevel](https://www.gohighlevel.com/)**, on Conversations: backend and performance.
 - 📊 Before that, **BrowserStack**: led the MySQL-to-ClickHouse reporting migration (500M+ row tables, from timeouts to under 300ms).
-- 🛠️ Lately building things from scratch to see how they work: [Git in Rust](https://github.com/vedant-kokate/git-rust), [Redis](https://github.com/vedant-kokate/redis-python), [SQLite](https://github.com/vedant-kokate/sqlite-python), [a DNS server](https://github.com/vedant-kokate/dns-server-python), [a BitTorrent client](https://github.com/vedant-kokate/bittorrent-python) and [a Claude Code-style agent](https://github.com/vedant-kokate/coding-agent-python), all through [CodeCrafters](https://app.codecrafters.io/users/vedant-kokate).
+- 🌱 **Open source:** nine merged contributions to [Eigen](https://gitlab.com/libeigen/eigen/-/merge_requests/3844), [Mergiraf](https://codeberg.org/mergiraf/mergiraf), [GitLab](https://gitlab.com/gitlab-org/developer-relations/contributor-success/contributors-gitlab-com/-/merge_requests/3506) and [its CLI](https://gitlab.com/gitlab-org/cli/-/merge_requests/4776), [go-mysql-server](https://github.com/dolthub/go-mysql-server/pull/4402) and [forgejo-cli](https://codeberg.org/forgejo-contrib/forgejo-cli/pulls/814).
 - 🛰️ Wrote the firmware for [BeliefSat](https://github.com/vedant-kokate/BeliefSat), a student-built PocketQube satellite launched via ISRO in 2025.
-- 🏆 All-India rank 271 in [Google Hash Code 2021](https://github.com/vedant-kokate/Hash-Code-2021) (10,000+ teams) · [260 Project Euler problems](https://github.com/vedant-kokate/Project-Euler), top 0.2%.
+- 🏆 All-India rank 271 in [Google Hash Code 2021](https://github.com/vedant-kokate/competitive-programming/tree/master/HashCode/2021) (10,000+ teams) · [260 Project Euler problems](https://github.com/vedant-kokate/Project-Euler), top 0.2%.
 - ✍️ I write about code, books and travel at [vedantkokate.me](https://vedantkokate.me/blog).
+
+## Things I've Built to See How They Work
+- **Data:** a [Kafka broker](https://github.com/vedant-kokate/kafka-go) in Go, a [Redis server](https://github.com/vedant-kokate/redis-python) with replication and persistence, and a [SQLite file reader](https://github.com/vedant-kokate/sqlite-python).
+- **Networking:** an [HTTP server](https://github.com/vedant-kokate/http-server-go) on raw TCP, a [BitTorrent client](https://github.com/vedant-kokate/bittorrent-python), a [DNS server](https://github.com/vedant-kokate/dns-server-python) and a [web application firewall](https://github.com/vedant-kokate/firewall-python).
+- **Tools:** a [shell](https://github.com/vedant-kokate/shell-go) in Go, a [Git in Rust](https://github.com/vedant-kokate/git-rust) that clones from GitHub, a [language interpreter](https://github.com/vedant-kokate/interpreter-python) and a [grep](https://github.com/vedant-kokate/grep-python) with its own regex engine.
+- **AI:** a [tokenizer](https://github.com/vedant-kokate/tokenizer-python) and a [GPT-2 engine](https://github.com/vedant-kokate/inference-engine-python) without NumPy or PyTorch, both matching the real model's output, and a [coding agent](https://github.com/vedant-kokate/coding-agent-python).
 
 <br>
 
@@ -57,9 +63,6 @@ I write code at HighLevel, read more than is probably healthy, and move to a new
 <div align="center">
   <a href="https://vedantkokate.me" target="_blank">
     <img src="https://img.shields.io/badge/Website-2ecc71?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
-  </a>
-  <a href="https://app.codecrafters.io/users/vedant-kokate" target="_blank">
-    <img src="https://img.shields.io/badge/CodeCrafters-111827?style=for-the-badge&logoColor=white" alt="CodeCrafters" />
   </a>
   <a href="https://www.linkedin.com/in/vedant-kokate-723030182/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
